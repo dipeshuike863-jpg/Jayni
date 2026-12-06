@@ -1,0 +1,18 @@
+com.jiya.ai/
+├── MainActivity.kt                  # Edge-to-edge host & runtime permission launcher
+├── data/
+│   ├── ClaudeBrainClient.kt         # Anthropic Messages API (2026-10-21) + Tool Use
+│   └── MemoryRepository.kt          # DataStore/JSON persistent memory & preferences
+├── voice/
+│   └── JiyaVoiceEngine.kt           # Live STT (RMS audio feed) + Natural Female TTS
+├── control/
+│   ├── AndroidAppController.kt      # App launcher, Flashlight, Alarms, Intents + Permission checks
+│   └── JiyaAccessibilityService.kt  # Optional deep UI control (explicit user consent)
+├── suggestions/
+│   └── SmartSuggestionEngine.kt     # Time, memory, & context-aware smart chips
+├── ui/
+│   ├── theme/JiyaTheme.kt           # Futuristic obsidian & neon blue-purple palette
+│   ├── components/JiyaOrb.kt        # Glowing multi-ring reactive AI orb
+│   ├── components/VoiceWaveform.kt  # Real-time 60fps multi-harmonic audio waveform
+│   └── screens/JiyaMainScreen.kt    # Mobile-friendly responsive Compose UI
+└── JiyaViewModel.kt                 # State machine (Idle / Listening / Thinking / Speaking)
