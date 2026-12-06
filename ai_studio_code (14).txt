@@ -1,0 +1,14 @@
+{
+  "name": "JIYA AI Cloud Build",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    }
+  },
+  "postCreateCommand": "bash -c 'mkdir -p $HOME/android-sdk/cmdline-tools && curl -sSL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o /tmp/cmdline.zip && unzip -q /tmp/cmdline.zip -d $HOME/android-sdk/cmdline-tools && mv $HOME/android-sdk/cmdline-tools/cmdline-tools $HOME/android-sdk/cmdline-tools/latest && rm /tmp/cmdline.zip && yes | $HOME/android-sdk/cmdline-tools/latest/bin/sdkmanager --licenses && $HOME/android-sdk/cmdline-tools/latest/bin/sdkmanager \"platform-tools\" \"platforms;android-36\" \"build-tools;35.0.0\" && curl -sSL https://services.gradle.org/distributions/gradle-8.11.1-bin.zip -o /tmp/gradle.zip && sudo unzip -q /tmp/gradle.zip -d /opt && sudo ln -sf /opt/gradle-8.11.1/bin/gradle /usr/local/bin/gradle && rm /tmp/gradle.zip'",
+  "containerEnv": {
+    "ANDROID_HOME": "/home/vscode/android-sdk",
+    "ANDROID_SDK_ROOT": "/home/vscode/android-sdk"
+  }
+}

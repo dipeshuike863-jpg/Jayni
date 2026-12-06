@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: jiya-gemini-backend
+    runtime: node
+    rootDir: jiya-backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
